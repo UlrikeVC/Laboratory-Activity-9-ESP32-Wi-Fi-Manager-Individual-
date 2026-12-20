@@ -1,0 +1,27 @@
+LAB 9 -- QUICK START (ESP32 DEVKIT V1 + VS CODE PLATFORMIO)
+
+1. Open extracted Lab9_ESP32_WiFi_Manager directory in VS Code.
+2. Open src/main.cpp. Replace BCA188-ESP32-XX with your assigned number.
+3. Connect your ESP32 with a USB DATA cable.
+4. Open VS Code > Terminal > New Terminal (in project root).
+5. Run:
+     pio device list
+     pio run -e esp32dev
+     pio run -e esp32dev -t upload --upload-port COM3
+     pio device monitor -p COM3 -b 115200
+   Replace COM3 with YOUR port from the first command.
+   For ESP32-S3, use -e esp32s3 and its actual COM port instead.
+6. On your phone: Wi-Fi > BCA188-ESP32-[NUMBER] > Stay connected.
+7. Browser > http://192.168.4.1 > Configure WiFi > select 2.4GHz router > password > Save.
+8. Verify Serial Monitor: WIFI CONNECTED + assigned IP.
+9. Run the four tests in README.md (in order).
+10. Put two ACTUAL screenshots in docs/screenshots/; fill README results table.
+11. GitHub: git init; git add .; git commit -m "Lab 9 submission"; create repo, push.
+
+FOR ARDUINO IDE (tool named by your handout):
+Open Arduino_IDE/Lab9_WiFiManager/Lab9_WiFiManager.ino;
+install esp32 by Espressif Systems and WiFiManager by tzapu;
+Tools > Board ESP32 Dev Module > COM port > Upload > Serial Monitor 115200.
+
+PHYSICAL CIRCUIT: Computer USB cable -> ESP32 USB socket. Nothing else.
+Press onboard BOOT (GPIO0) for 3 seconds, then RELEASE to erase saved Wi-Fi.
