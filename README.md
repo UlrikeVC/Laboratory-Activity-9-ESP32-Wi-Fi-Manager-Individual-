@@ -1,8 +1,7 @@
 # Laboratory Activity 9: ESP32 Wi-Fi Manager (Individual)
 
-**Student name:** [ENTER YOUR NAME]  
-**Assigned number:** [ENTER YOUR NUMBER, e.g. 07]  
-**Required setup AP SSID:** `BCA188-ESP32-XX` (replace XX with your assigned number)  
+**Student name:** Ulrike Vaughn C. Cobrado
+**Required setup AP SSID:** `BCA188-ESP32-XX`  
 **Board actually tested:** [ESP32 DevKit V1 / ESP32-S3]  
 **Programming software:** [Arduino IDE / VS Code PlatformIO]
 
@@ -29,7 +28,6 @@
 
 No external sensor, resistor, relay, breadboard, or jumper wiring is needed.
 
-![Detailed lab wiring and Wi-Fi flow](docs/CIRCUIT_DIAGRAM.png)
 
 The only physical cable connects **computer USB** to **ESP32 USB**. The ESP32's on-board **BOOT (GPIO0) button** is pressed, not wired externally. ESP32 ↔ phone/router communication is over Wi-Fi, not electrical wires.
 
